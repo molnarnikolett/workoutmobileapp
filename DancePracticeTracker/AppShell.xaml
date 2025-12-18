@@ -1,0 +1,11 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:views="clr-namespace:DancePracticeTracker.Views"
+       x:Class="DancePracticeTracker.AppShell">
+    <TabBar>
+        <ShellContent Title="Edzésösszesítő" ContentTemplate="{DataTemplate views:DashboardPage}" />
+        <ShellContent Title="Új edzés" ContentTemplate="{DataTemplate views:AddWorkoutPage}" />
+        <ShellContent Title="Napló" ContentTemplate="{DataTemplate views:WorkoutListPage}" />
+        <ShellContent Title="Galéria" ContentTemplate="{DataTemplate views:GalleryPage}" />
+    </TabBar>
+</Shell>

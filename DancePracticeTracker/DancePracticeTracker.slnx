@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../DancePracticeTracker.Model/DancePracticeTracker.Model.csproj" />
+  <Project Path="DancePracticeTracker.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
